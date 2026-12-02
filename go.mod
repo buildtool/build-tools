@@ -15,7 +15,7 @@ require (
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/containerd/containerd/v2 v2.4.2
 	github.com/containerd/platforms v1.0.0-rc.5
-	github.com/go-git/go-git/v5 v5.19.3
+	github.com/go-git/go-git/v5 v5.19.4
 	github.com/liamg/tml v0.7.1
 	github.com/moby/buildkit v0.35.1
 	github.com/moby/moby/api v1.57.0
