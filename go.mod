@@ -1,6 +1,6 @@
 module github.com/buildtool/build-tools
 
-go 1.27.4
+go 1.27.5
 
 require (
 	dario.cat/mergo v1.0.2
