@@ -27,7 +27,7 @@ require (
 	github.com/tonistiigi/fsutil v0.0.0-20261103125000-e075fd9305eb
 	gitlab.com/unboundsoftware/apex-mocks v0.2.0
 	golang.org/x/crypto v0.61.0
-	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
+	golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152
 	golang.org/x/sync v0.25.0
 	google.golang.org/grpc v1.85.1
 	gopkg.in/yaml.v3 v3.0.1
