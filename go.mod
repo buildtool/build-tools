@@ -24,7 +24,7 @@ require (
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
-	github.com/tonistiigi/fsutil v0.0.0-20261209151937-4358837182c7
+	github.com/tonistiigi/fsutil v0.0.0-20261211084129-5fbfb202d4e0
 	gitlab.com/unboundsoftware/apex-mocks v0.2.0
 	golang.org/x/crypto v0.61.0
 	golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152
