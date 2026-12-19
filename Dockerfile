@@ -20,7 +20,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-FROM amd64/golang:1.27.5@sha256:a0108267bdbe8493392ebee1523a58e04254f48f647acd4315b36e74bd00b756 as go-build
+FROM amd64/golang:1.27.5@sha256:e212090d4062a6da58f484c475781eab299a12234a4741fc246b563d994b176e as go-build
 
 RUN go install sigs.k8s.io/aws-iam-authenticator/cmd/aws-iam-authenticator@v0.7.2
 
